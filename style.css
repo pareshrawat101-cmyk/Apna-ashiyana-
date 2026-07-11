@@ -58,11 +58,11 @@ h1,h2,h3,h4{font-family:var(--font-display);font-weight:600;line-height:1.18;}
 }
 .nav-links{display:none;gap:26px;font-size:14.5px;color:var(--text-dim);align-items:center;}
 .nav-links a:hover{color:var(--blue);}
-.nav-cta{display:none;}
+.nav-cta.btn{display:none;}
 .nav-toggle{background:none;border:1px solid var(--border-strong);border-radius:8px;width:38px;height:38px;display:flex;align-items:center;justify-content:center;cursor:pointer;}
 @media (min-width:900px){
   .nav-links{display:flex;}
-  .nav-cta{display:inline-flex;}
+  .nav-cta.btn{display:inline-flex;}
   .nav-toggle{display:none;}
 }
 .mobile-menu{display:none;flex-direction:column;background:#fff;border-bottom:1px solid var(--border);}

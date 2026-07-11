@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Share Your Requirement — Apna Ashiyana</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="enquiry-header">
+  <div class="wrap">
+    <a href="index.html" class="back-link">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+      Back to home
+    </a>
+    <a href="index.html" class="brand-logo" style="height: 40px; text-decoration: none;">
+      <img src="logo.png" alt="Apna Ashiyana Logo" style="height: 40px;" />
+      <span class="brand-name" style="font-size: 18px;">Apna <span>Ashiyana</span></span>
+    </a>
+  </div>
+</header>
+
+<div class="enquiry-wrap">
+
+  <div class="info-card">
+    <h2>Tell us what you need</h2>
+    <p>Pick a category, share your phone number and a short requirement — our local team will call you back, usually within 24 hours.</p>
+
+    <div class="category-grid" id="categoryGrid">
+      <div class="category-chip" data-value="Plot Sale">Plot Sale</div>
+      <div class="category-chip" data-value="House Sale">House Sale</div>
+      <div class="category-chip" data-value="Rent">Rent</div>
+      <div class="category-chip" data-value="Construction">Construction</div>
+      <div class="category-chip" data-value="Loans">Loans</div>
+      <div class="category-chip" data-value="Property Dealer / Agent">Dealers / Agents</div>
+      <div class="category-chip" data-value="Owner (selling)">Owner (Selling)</div>
+      <div class="category-chip" data-value="Buyer (looking to buy)">Buyer (Looking to Buy)</div>
+    </div>
+
+    <div class="contact-strip">
+      <a href="tel:+918273953596">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.362 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+        +91 8273953596
+      </a>
+      <a href="mailto:pareshrawat101@gmail.com">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg>
+        pareshrawat101@gmail.com
+      </a>
+      <a href="#">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+        Usually respond within 24 hours
+      </a>
+    </div>
+  </div>
+
+  <div class="form-card">
+    <h3>Your details</h3>
+    <p class="sub">All fields marked required help us route your enquiry correctly.</p>
+
+    <form id="enquiryForm" novalidate>
+
+      <div class="field" data-field="category">
+        <label for="category">I'm enquiring about</label>
+        <select id="category" name="category">
+          <option value="Plot Sale">Plot Sale</option>
+          <option value="House Sale">House Sale</option>
+          <option value="Rent">Rent (looking for / letting out)</option>
+          <option value="Construction">Construction</option>
+          <option value="Loans">Loans</option>
+          <option value="Property Dealer / Agent">Property Dealer / Agent</option>
+          <option value="Owner (selling)">Owner (selling a property)</option>
+          <option value="Buyer (looking to buy)">Buyer (looking to buy)</option>
+        </select>
+      </div>
+
+      <div class="field" data-field="name">
+        <label for="name">Full name</label>
+        <input type="text" id="name" name="name" placeholder="Your full name" autocomplete="name" />
+        <span class="err">Enter your name.</span>
+      </div>
+
+      <div class="field" data-field="phone">
+        <label for="phone">Phone number</label>
+        <input type="tel" id="phone" name="phone" placeholder="10-digit mobile number" inputmode="tel" autocomplete="tel" />
+        <span class="err">Enter a valid phone number.</span>
+      </div>
+
+      <div class="field" data-field="email">
+        <label for="email">Email address</label>
+        <input type="email" id="email" name="email" placeholder="name@example.com" autocomplete="email" />
+        <span class="err">Enter a valid email.</span>
+      </div>
+
+      <div class="field" data-field="address">
+        <label for="address">Location / area in Haldwani</label>
+        <input type="text" id="address" name="address" placeholder="e.g. Kusumkhera, Haldwani" />
+        <span class="err">Enter a location or area.</span>
+      </div>
+
+      <div class="field" data-field="pincode">
+        <label for="pincode">Pin code</label>
+        <input type="text" id="pincode" name="pincode" placeholder="6-digit pin code" inputmode="numeric" maxlength="6" />
+        <span class="err">Enter a valid 6-digit pin code.</span>
+      </div>
+
+      <div class="field" data-field="budget">
+        <label for="budget">Budget (approx, in &#8377;)</label>
+        <input type="text" id="budget" name="budget" placeholder="e.g. 15,00,000 or Not sure yet" />
+        <span class="err">Let us know an approximate budget, or write 'not sure'.</span>
+      </div>
+
+      <div class="field" data-field="message">
+        <label for="message">Your requirement</label>
+        <textarea id="message" name="message" placeholder="Describe what you're looking for — size, type, timeline, etc."></textarea>
+        <span class="err">Please describe your requirement.</span>
+      </div>
+
+      <input type="hidden" id="time" name="time" value="" />
+
+      <div class="form-submit">
+        <button type="submit" class="btn btn-red btn-block" id="submitBtn">Send my requirement</button>
+      </div>
+      <p class="form-note">We'll only use these details to contact you about your enquiry.</p>
+
+      <div class="status-box" id="statusBox"></div>
+    </form>
+  </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+<script>
+  (function () {
+    emailjs.init("o7LVVDuzlx3KGYtpm");
+
+    var params = new URLSearchParams(window.location.search);
+    var categoryFromUrl = params.get('category');
+    var categoryMap = {
+      'plot-sale': 'Plot Sale',
+      'house-sale': 'House Sale',
+      'rent': 'Rent',
+      'construction': 'Construction',
+      'loans': 'Loans',
+      'dealers': 'Property Dealer / Agent',
+      'owner': 'Owner (selling)',
+      'buyer': 'Buyer (looking to buy)'
+    };
+    var categorySelect = document.getElementById('category');
+    var chips = document.querySelectorAll('.category-chip');
+
+    function setActiveCategory(value) {
+      categorySelect.value = value;
+      chips.forEach(function (chip) {
+        chip.classList.toggle('active', chip.getAttribute('data-value') === value);
+      });
+    }
+
+    if (categoryFromUrl && categoryMap[categoryFromUrl]) {
+      setActiveCategory(categoryMap[categoryFromUrl]);
+    } else {
+      setActiveCategory(categorySelect.value);
+    }
+
+    chips.forEach(function (chip) {
+      chip.addEventListener('click', function () {
+        setActiveCategory(chip.getAttribute('data-value'));
+      });
+    });
+    categorySelect.addEventListener('change', function () {
+      setActiveCategory(categorySelect.value);
+    });
+
+    var form = document.getElementById('enquiryForm');
+    var statusBox = document.getElementById('statusBox');
+    var submitBtn = document.getElementById('submitBtn');
+
+    function setError(fieldName, show) {
+      var el = form.querySelector('[data-field="' + fieldName + '"]');
+      if (el) el.classList.toggle('invalid', show);
+    }
+
+    function validate() {
+      var ok = true;
+      var name = form.name.value.trim();
+      var phone = form.phone.value.trim();
+      var email = form.email.value.trim();
+      var address = form.address.value.trim();
+      var pincode = form.pincode.value.trim();
+      var budget = form.budget.value.trim();
+      var message = form.message.value.trim();
+
+      if (!name) { setError('name', true); ok = false; } else setError('name', false);
+
+      var phoneOk = /^[0-9+\-\s]{7,15}$/.test(phone);
+      if (!phoneOk) { setError('phone', true); ok = false; } else setError('phone', false);
+
+      var emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+      if (!emailOk) { setError('email', true); ok = false; } else setError('email', false);
+
+      if (!address) { setError('address', true); ok = false; } else setError('address', false);
+
+      var pinOk = /^\d{6}$/.test(pincode);
+      if (!pinOk) { setError('pincode', true); ok = false; } else setError('pincode', false);
+
+      if (!budget) { setError('budget', true); ok = false; } else setError('budget', false);
+
+      if (!message) { setError('message', true); ok = false; } else setError('message', false);
+
+      return ok;
+    }
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      statusBox.className = 'status-box';
+
+      if (!validate()) {
+        statusBox.textContent = 'Please fix the highlighted fields before sending.';
+        statusBox.className = 'status-box show error';
+        return;
+      }
+
+      document.getElementById('time').value = new Date().toLocaleString('en-IN', { dateStyle: 'medium', timeStyle: 'short' });
+
+      submitBtn.disabled = true;
+      submitBtn.innerHTML = '<span class="spinner"></span> Sending...';
+
+      // Note: this project's EmailJS template uses fixed variable names
+      // (name, email, address, pincode, utr, amount, message, time).
+      // Here "utr" carries the phone number and "amount" carries the budget,
+      // and the enquiry category is folded into the message text.
+      var templateParams = {
+        name: form.name.value.trim(),
+        email: form.email.value.trim(),
+        address: form.address.value.trim(),
+        pincode: form.pincode.value.trim(),
+        utr: form.phone.value.trim(),
+        amount: form.budget.value.trim(),
+        message: '[' + categorySelect.value + '] ' + form.message.value.trim(),
+        time: document.getElementById('time').value
+      };
+
+      emailjs.send('service_dp5zyfr', 'template_p6tm18q', templateParams)
+        .then(function () {
+          statusBox.textContent = 'Thanks! Your requirement has been sent — we will call you back soon.';
+          statusBox.className = 'status-box show success';
+          form.reset();
+          setActiveCategory(categorySelect.value);
+          submitBtn.disabled = false;
+          submitBtn.textContent = 'Send my requirement';
+        })
+        .catch(function (err) {
+          statusBox.textContent = 'Something went wrong sending your details. Please try again, or email us directly at pareshrawat101@gmail.com.';
+          statusBox.className = 'status-box show error';
+          submitBtn.disabled = false;
+          submitBtn.textContent = 'Send my requirement';
+          console.error('EmailJS error:', err);
+        });
+    });
+  })();
+</script>
+</body>
+</html>
